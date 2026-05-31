@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sudoku Duel</title>
+    <link rel="stylesheet" href="/styles.css?v=20260531-2" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="masthead">
+        <span>Vol. I · No. 1</span>
+        <span id="connectionLabel" class="conn-status">offline</span>
+      </header>
+
+      <section class="hero">
+        <p class="eyebrow">Race Edition</p>
+        <h1>Sudoku Duel</h1>
+      </section>
+
+      <section class="lobby-card">
+        <div class="lobby-head">
+          <div>
+            <h2>开一局</h2>
+            <p>输入相同三位数字即可同房间 PK</p>
+          </div>
+          <strong id="roomLabel">未加入</strong>
+        </div>
+        <div class="room-tools">
+          <label class="name-field">
+            <span>昵称</span>
+            <input id="nameInput" type="text" maxlength="18" autocomplete="nickname" inputmode="text" />
+          </label>
+          <label class="name-field">
+            <span>房间号</span>
+            <input id="roomInput" inputmode="numeric" maxlength="3" placeholder="123" />
+          </label>
+          <label class="name-field">
+            <span>难度</span>
+            <select id="difficultySelect">
+              <option value="1">1 简单</option>
+              <option value="2">2 轻松</option>
+              <option value="3" selected>3 标准</option>
+              <option value="4">4 困难</option>
+              <option value="5">5 极难</option>
+            </select>
+          </label>
+          <button id="newRoomButton" type="button">创建/加入</button>
+          <button id="copyLinkButton" type="button" disabled>复制链接</button>
+        </div>
+      </section>
+
+      <section class="scoreboard" aria-label="玩家完成进度">
+        <div id="players" class="players"></div>
+      </section>
+
+      <section class="meta-strip" aria-live="polite">
+        <div>
+          <span>状态</span>
+          <strong id="gameStatus">输入房间号后创建/加入</strong>
+        </div>
+        <div>
+          <span>计时</span>
+          <strong id="timer">00:00</strong>
+        </div>
+      </section>
+
+      <section class="board-frame" aria-label="你的数独棋盘">
+        <div id="countdown" class="countdown hidden"></div>
+        <div id="board" class="sudoku-board"></div>
+      </section>
+
+      <section id="numberPad" class="number-pad" aria-label="数字键盘"></section>
+
+      <section class="board-actions">
+        <button id="eraseButton" type="button">清除</button>
+        <button id="checkButton" type="button">提交答案</button>
+        <button id="newGameButton" type="button" disabled>New Game</button>
+      </section>
+
+      <footer class="footer">Two players · One puzzle · <em>No hints</em></footer>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

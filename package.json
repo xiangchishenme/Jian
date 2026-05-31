@@ -1,0 +1,12 @@
+{
+  "name": "sudoku-duel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A link-shareable two-player Sudoku duel game.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
